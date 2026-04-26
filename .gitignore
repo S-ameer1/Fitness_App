@@ -1,0 +1,22 @@
+# Maven
+target/
+
+# Gradle
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# Env
+.env
+
+# Node
+node_modules/
